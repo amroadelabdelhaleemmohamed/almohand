@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:newsuba/core/app_colore.dart';
 import 'package:newsuba/views/auth/ui/logen_view.dart';
 
 void main() {
@@ -15,6 +16,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'المهندس',
       theme: ThemeData(
+        scaffoldBackgroundColor: App_Colors.KScaflodColor,
         
       ),
       home: LogenView(),
